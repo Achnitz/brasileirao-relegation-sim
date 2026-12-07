@@ -50,7 +50,7 @@ Rscript R/model.R    # fits the model, simulates, writes output/funnel.csv and o
 Rscript R/charts.R   # draws the three charts in output/ (needs ggplot2 and the Inter font)
 ```
 
-Base R only for the model; `ggplot2` for the charts. The seed is fixed, so the numbers above reproduce exactly. Chart labels are in Portuguese, as published.
+Base R only for the model; `ggplot2` for the charts. The seed is fixed, so the numbers above reproduce exactly. Chart labels are in Portuguese, as published, so run R under a UTF-8 locale to keep the accents.
 
 ## Data
 
